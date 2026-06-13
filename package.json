@@ -4,7 +4,7 @@
   "license": "MIT",
   "devDependencies": {
     "http-server": "^0.6.1",
-    "tmp": "0.0.23",
+    "tmp": "0.2.6",
     "shelljs": "^0.2.6"
   },
   "scripts": {
